@@ -1,4 +1,3 @@
-Our App Helps Not Only General Users But Also Helps users Who are blind .This app perform Arithmetic operations. This App gives voice operations anything on the app. User  can just speak out their desired operation, the App will Speak out the output.
+Not only does our app benefit regular users, but it also benefits physical challenge people. This software carries out mathematical procedures. Anything on the app is voice-operated thanks to this app. The user only needs to say their desired action, and the app will read out the results.
 
-
-     This App uses various libraries for Speech Recognition and  Processing.
+Different libraries are used in this app for speech processing and recognition.
