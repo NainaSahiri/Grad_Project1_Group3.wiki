@@ -2,18 +2,18 @@ Not only does our app benefit regular users, but it also benefits physical chal
 
 Web Speech API is being used for our project to give voice input output functionality to the calculator.
 
-#####September 9th
+##### September 9th
 
-######Anjana Thanguturi 
+###### Anjana Thanguturi 
 Designed prototype and discussed about that in client meeting. Need to do the updates and also work on database schema.
 <br>
 ![Prototype](Thanguturi_Prototype.JPG)
 
-######Sindhuja Vilipala
+###### Sindhuja Vilipala
 I designed a prototype and discussed it with team members and with the professor, I need to do some changes as per the professor’s suggestion.<br>
 ![Second prototype](Vilipala_Prototype.PNG)
 
-######Srujan Kumar Reddy Yeruva
+###### Srujan Kumar Reddy Yeruva
 Have designed the UI layout for the protoypes and discussed the same with professor. Work on DB schemas which is planned for next week.
 <br>
 ![Third_Prototype](Yeruva_Prototype.PNG)
