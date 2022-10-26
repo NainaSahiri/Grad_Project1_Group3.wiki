@@ -1,11 +1,11 @@
 Not only does our app benefit regular users, but it also benefits physical challenge people. This software carries out mathematical procedures. Anything on the app is voice-operated thanks to this app. The user only needs to say their desired action, and the app will read out the results.
 
-Web Speech API is being used for our project to give voice input output functionality to the calculator.
+Web Speech API is being used for our project to give voice input-output functionality to the calculator.
 
 ##### September 9th
 
 ###### Anjana Thanguturi 
-Designed prototype and discussed about that in client meeting. Need to do the updates and also work on database schema.
+Designed a prototype and discussed that in a client meeting. Need to do the updates and also work on the database schema.
 <br>
 ![Prototype](https://github.com/NainaSahiri/Grad_Project1_Group3/blob/main/Prototypes/Thanguturi_Prototype.JPG)
 
