@@ -2,6 +2,7 @@ Not only does our app benefit regular users, but it also benefits physical chal
 Web Speech API is being used for our project to give voice input-output functionality to the calculator.
 
 ## Table of Contents
+1. [August 26](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#august-26-2022)
 1. [September 9th](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#september-9th)
 ###### September 9th
 
