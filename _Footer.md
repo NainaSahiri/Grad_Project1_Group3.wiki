@@ -2,7 +2,7 @@ Not only does our app benefit regular users, but it also benefits physical chal
 
 [comment]: # (here is an example of a section hyperlink to a different section of the document. Inside the square brackets is the visible link, inside the parenthesis you need to replace the spaces with "-" marks and use all lowercase)
 [Anjana Thaguturi](#anjana-thanguturi)  
-[Sindhuja Vilipala](#sindjuja-vilipala)  
+[Sindhuja Vilipala](#sindhuja-vilipala)  
 Web Speech API is being used for our project to give voice input-output functionality to the calculator.
 
 ##### September 9th
