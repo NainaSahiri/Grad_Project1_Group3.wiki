@@ -5,9 +5,9 @@ Not only does our app benefit regular users, but it also benefits physical chal
 [Sindhuja Vilipala](#sindhuja-vilipala)  
 Web Speech API is being used for our project to give voice input-output functionality to the calculator.
 
-[September 9th](#september-9th)
+######September 9th
 
-[comment]: #(###### Anjana Thanguturi
+###### Anjana Thanguturi
 Designed a prototype and discussed that in a client meeting. Need to do the updates and also work on the database schema.
 
 ![Prototype](https://github.com/NainaSahiri/Grad_Project1_Group3/blob/main/Prototypes/Thanguturi_Prototype.JPG))
@@ -34,8 +34,9 @@ Designed the layout for prototype and we are planning to work on database schema
 ![Fifth_Prototype](https://github.com/NainaSahiri/Grad_Project1_Group3/blob/main/Prototypes/PriyaPrototype.png)
 
 
-###### August 26, 2022
-We finalized three proposals to discuss with professor after internal discussion and explained them to professor. One of our proposals i.e., Speaking Calculator is approved by professor
+
+[comment]: (We finalized three proposals to discuss with professor after internal discussion and explained them to professor. One of our proposals i.e., Speaking Calculator is approved by professor)
+[August 26, 2022](august-26)
 
 ###### September 2, 2022
 We have researched for multiple libraries across different platforms such as IOS, android and web page. As Web Speech API is a public library and more flexible, we have finalized the same to be implemented in our project.
