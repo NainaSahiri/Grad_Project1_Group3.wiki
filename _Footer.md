@@ -1,5 +1,4 @@
-Not only does our app benefit regular users, but it also benefits physical challenge people. This software carries out mathematical procedures. Anything on the app is voice-operated thanks to this app. The user only needs to say their desired action, and the app will read out the results.
-Web Speech API is being used for our project to give voice input-output functionality to the calculator.
+Project Introduction: Not only does our app benefit regular users, but it also benefits physical challenge people. This software carries out mathematical procedures. Anything on the app is voice-operated thanks to this app. The user only needs to say their desired action, and the app will read out the results. Web Speech API is being used for our project to give voice input-output functionality to the calculator.
 
 ## Table of Contents
 1. [August 26](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#august-26-2022)
@@ -13,13 +12,11 @@ Web Speech API is being used for our project to give voice input-output function
 9. [October 28](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#october-28-2022)
 10. [November 4](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#november-4-2022)
 11. [November 11](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#november-11-2022)
-###### September 9th
 
 ###### Anjana Thanguturi
 Designed a prototype and discussed that in a client meeting. Need to do the updates and also work on the database schema.
-
+<br>
 ![Prototype](https://github.com/NainaSahiri/Grad_Project1_Group3/blob/main/Prototypes/Thanguturi_Prototype.JPG))
-
 
 ###### Sindhuja Vilipala
 I designed a prototype and discussed it with team members and with the professor, I need to do some changes as per the professor’s suggestion.
