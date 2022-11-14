@@ -5,7 +5,7 @@ Not only does our app benefit regular users, but it also benefits physical chal
 [Sindhuja Vilipala](#sindhuja-vilipala)  
 Web Speech API is being used for our project to give voice input-output functionality to the calculator.
 
-##### September 9th
+[September 9th](#september-9th)
 
 ###### Anjana Thanguturi 
 Designed a prototype and discussed that in a client meeting. Need to do the updates and also work on the database schema.
