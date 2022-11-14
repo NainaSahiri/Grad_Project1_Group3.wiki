@@ -32,8 +32,8 @@ Designed the layout for prototype and we are planning to work on database schema
 ![Fifth_Prototype](https://github.com/NainaSahiri/Grad_Project1_Group3/blob/main/Prototypes/PriyaPrototype.png)
 
 
-[August 26, 2022](august-26)
-[comment]: (We finalized three proposals to discuss with professor after internal discussion and explained them to professor. One of our proposals i.e., Speaking Calculator is approved by professor)
+###### August 26, 2022
+We finalized three proposals to discuss with professor after internal discussion and explained them to professor. One of our proposals i.e., Speaking Calculator is approved by professor.
 
 
 ###### September 2, 2022
