@@ -3,7 +3,16 @@ Web Speech API is being used for our project to give voice input-output function
 
 ## Table of Contents
 1. [August 26](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#august-26-2022)
-1. [September 9th](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#september-9th)
+2. [September 2](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#september-2-2022)
+3. [September 9th](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#september-9th)
+4. [September 16](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#september-16-2022)
+5. [September 23](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#september-23-2022)
+6. [September 30](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#september-30-2022)
+7. [October 7](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#october-7-2022)
+8. [October 14](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#october-14-2022)
+9. [October 28](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#october-28-2022)
+10. [November 4](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#november-4-2022)
+11. [November 11](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#november-11-2022)
 ###### September 9th
 
 ###### Anjana Thanguturi
