@@ -60,3 +60,6 @@ We are completed with math functions and working on UI Design. And we are succes
 
 ###### November 4, 2022
 We were able to complete UI part of our application. Still working on DB integration and looking out on how to bind SSL certificate to our website
+
+###### November 11, 2022
+UI part of our application is completed while working on integrating the same with code functionality. Also need to resolve the DB integration.
