@@ -7,10 +7,10 @@ Web Speech API is being used for our project to give voice input-output function
 
 [September 9th](#september-9th)
 
-###### Anjana Thanguturi 
+[comment]: #(###### Anjana Thanguturi
 Designed a prototype and discussed that in a client meeting. Need to do the updates and also work on the database schema.
-<br>
-![Prototype](https://github.com/NainaSahiri/Grad_Project1_Group3/blob/main/Prototypes/Thanguturi_Prototype.JPG)
+
+![Prototype](https://github.com/NainaSahiri/Grad_Project1_Group3/blob/main/Prototypes/Thanguturi_Prototype.JPG))
 
 
 ###### Sindhuja Vilipala
