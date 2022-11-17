@@ -50,29 +50,49 @@ We finalized three proposals to discuss with professor after internal discussion
 ###### September 2, 2022
 We have researched for multiple libraries across different platforms such as IOS, android and web page. As Web Speech API is a public library and more flexible, we have finalized the same to be implemented in our project.
 
+<a href="#top">Back to top</a>
+
 ###### September 9, 2022
 We had some discussion about creating prototype for our project and we decided the project flow by dividing into phases. We have successfully designed the UI layout prototype for our project.
+
+<a href="#top">Back to top</a>
 
 ###### September 16, 2022
 We have implemented the prototype. And we discussed with the client regarding the database of Speaking Calculator. As we discussed to Store data of history we need to use one table and 2 columns which are time-stamp and expression.
 
+<a href="#top">Back to top</a>
+
 ###### September 23, 2022
 We have implemented the prototype with Web Speech API functionalities where we integrated speech recognition and speech synthesis functionalities.
+
+<a href="#top">Back to top</a>
 
 ###### September 30, 2022
 We have worked on the presentation and done the knowledge transfer on the topics we learnt so far related to our project.
 
+<a href="#top">Back to top</a>
+
 ###### October 7, 2022
 Tried to implement SQLite database and gave a presentation demo on our project.
+
+<a href="#top">Back to top</a>
 
 ###### October 14, 2022
 Successful in connecting SQLite to Javascript and Worked on trigonometric and its inverse functions.
 
+<a href="#top">Back to top</a>
+
 ###### October 28, 2022
 We are completed with math functions and working on UI Design. And we are successful in hosting our application in AWS EC2. We tried to work with AWS RDS, but we are facing some issues with that.
+
+<a href="#top">Back to top</a>
 
 ###### November 4, 2022
 We were able to complete UI part of our application. Still working on DB integration and looking out on how to bind SSL certificate to our website
 
+<a href="#top">Back to top</a>
+
 ###### November 11, 2022
 UI part of our application is completed while working on integrating the same with code functionality. Also need to resolve the DB integration.
+
+<a href="#top">Back to top</a>
