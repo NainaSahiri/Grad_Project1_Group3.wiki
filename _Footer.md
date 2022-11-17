@@ -1,6 +1,7 @@
 Project Introduction: Not only does our app benefit regular users, but it also benefits physical challenge people. This software carries out mathematical procedures. Anything on the app is voice-operated thanks to this app. The user only needs to say their desired action, and the app will read out the results. Web Speech API is being used for our project to give voice input-output functionality to the calculator.
 
 ## Table of Contents
+## Sprint Updates:
 1. [August 26](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#august-26-2022)
 2. [September 2](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#september-2-2022)
 3. [September 9th](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#september-9th)
