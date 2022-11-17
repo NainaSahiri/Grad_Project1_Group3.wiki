@@ -4,7 +4,7 @@ Project Introduction: Not only does our app benefit regular users, but it also b
 ### Sprint Updates:
 1. [August 26](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#august-26-2022)
 2. [September 2](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#september-2-2022)
-3. [September 9](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#september-9)
+3. [September 9](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#september-9-2022)
 4. [September 16](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#september-16-2022)
 5. [September 23](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#september-23-2022)
 6. [September 30](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#september-30-2022)
