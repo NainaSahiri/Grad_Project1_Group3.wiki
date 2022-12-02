@@ -13,7 +13,7 @@ Project Introduction: Not only does our app benefit regular users, but it also b
 9. [October 28](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#october-28-2022)
 10. [November 4](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#november-4-2022)
 11. [November 11](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#november-11-2022)
-12. [November 18](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#november-11-2022-1)
+12. [November 18](https://github.com/NainaSahiri/Grad_Project1_Group3/wiki#november-18-2022)
 
 
 
